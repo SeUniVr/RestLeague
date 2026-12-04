@@ -69,7 +69,7 @@ Tools will be run by using [RESTgym](https://github.com/SeUniVr/RESTgym), with a
 
 All runs will execute in an organizer-controlled sandbox, deployed on proprietary hardware. Network access from within the sandbox is restricted to the target API's endpoint only. Metrics will be collected by the independent, organizer-run Restats tool included in RESTgym.
 
-Experiments will be executed on a 128-core machine with 386GB of RAM, enabling parallel testing sessions. To each tool, 8 cores and 16GB of RAM will be reserved. The machine used in the experiments is equipped with an Nvidia RTX 4090 video card, available for the tools.
+Experiments will be executed on a 128-core machine with 384GB of RAM, enabling parallel testing sessions. To each tool, 8 cores and 16GB of RAM will be reserved. The machine used in the experiments is equipped with an Nvidia RTX 4090 video card, available for the tools.
 
 > **LLM Adoption** <br>
 > To regulate language model usage, remotely accessed LLMs are forbidden. Competing tools can use small or large language models, given they can be locally run on the evaluation platform.
